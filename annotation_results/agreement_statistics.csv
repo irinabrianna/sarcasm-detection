@@ -1,0 +1,5 @@
+Round,Condition,Scope,N,Agreements,Agreement %,Kappa
+1,Without context,All labels,150,81,54.0,0.3005811596161644
+1,Without context,Both definite,88,66,75.0,0.5
+2,With context,All labels,150,129,86.0,0.681206355632021
+2,With context,Both definite,146,128,87.67123287671232,0.7075450701090585

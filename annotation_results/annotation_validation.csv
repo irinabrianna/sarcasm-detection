@@ -1,0 +1,5 @@
+Annotator,Round,Rows,Missing fields,Duplicate IDs,IDs match,Hash matches,Valid labels
+Irina,1,150,0,0,True,True,True
+Irina,2,150,0,0,True,True,True
+Tudor,1,150,0,0,True,True,True
+Tudor,2,150,0,0,True,True,True

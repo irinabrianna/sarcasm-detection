@@ -1,0 +1,107 @@
+{
+  "comparison": "Exact equality; no numerical differences",
+  "original_sha256_unchanged": "fb93a32fc2dd396b22ff4c21b469d7bad3a44a6fa033ac35e17f6cd87f15909e",
+  "dataset_sizes": {
+    "df": 3451,
+    "development": 3450,
+    "X_train": 2760,
+    "X_validation": 690,
+    "official_raw": 1400,
+    "X_test": 1394
+  },
+  "checks": [
+    "df",
+    "feature_comparison",
+    "stats_df",
+    "development",
+    "official_raw",
+    "official_test",
+    "X_train",
+    "X_validation",
+    "X_development",
+    "X_test",
+    "partition_summary",
+    "validation_results",
+    "test_results",
+    "error_analysis",
+    "cue_summary",
+    "y_train",
+    "y_validation",
+    "y_development",
+    "y_test",
+    "category_counts",
+    "split indices",
+    "all validation and test predictions",
+    "final logistic coefficients",
+    "selected model",
+    "error counts"
+  ],
+  "validation_metrics": {
+    "Model 0: Majority": {
+      "Accuracy": 0.7507246376811594,
+      "Sarcastic precision": 0.0,
+      "Sarcastic recall": 0.0,
+      "Sarcastic F1": 0.0,
+      "Macro F1": 0.4288079470198676
+    },
+    "Model 1: TF-IDF": {
+      "Accuracy": 0.6594202898550725,
+      "Sarcastic precision": 0.33678756476683935,
+      "Sarcastic recall": 0.37790697674418605,
+      "Sarcastic F1": 0.3561643835616438,
+      "Macro F1": 0.5623186449827924
+    },
+    "Model 2: Linguistic": {
+      "Accuracy": 0.5463768115942029,
+      "Sarcastic precision": 0.30997304582210244,
+      "Sarcastic recall": 0.6686046511627907,
+      "Sarcastic F1": 0.42357274401473294,
+      "Macro F1": 0.5248090721268408
+    },
+    "Model 3: Combined": {
+      "Accuracy": 0.6811594202898551,
+      "Sarcastic precision": 0.375,
+      "Sarcastic recall": 0.4186046511627907,
+      "Sarcastic F1": 0.3956043956043956,
+      "Macro F1": 0.5895344812667648
+    }
+  },
+  "test_metrics": {
+    "Model 0: Majority": {
+      "Accuracy": 0.8565279770444764,
+      "Sarcastic precision": 0.0,
+      "Sarcastic recall": 0.0,
+      "Sarcastic F1": 0.0,
+      "Macro F1": 0.4613601236476043
+    },
+    "Model 1: TF-IDF": {
+      "Accuracy": 0.6621233859397417,
+      "Sarcastic precision": 0.20734341252699784,
+      "Sarcastic recall": 0.48,
+      "Sarcastic F1": 0.2895927601809955,
+      "Macro F1": 0.533972850678733
+    },
+    "Model 2: Linguistic": {
+      "Accuracy": 0.48493543758967,
+      "Sarcastic precision": 0.1810344827586207,
+      "Sarcastic recall": 0.735,
+      "Sarcastic F1": 0.29051383399209485,
+      "Macro F1": 0.44311727735640777
+    },
+    "Model 3: Combined": {
+      "Accuracy": 0.6585365853658537,
+      "Sarcastic precision": 0.2283464566929134,
+      "Sarcastic recall": 0.58,
+      "Sarcastic F1": 0.327683615819209,
+      "Macro F1": 0.5494187309865276
+    }
+  },
+  "sarcasm_detection_lines": {
+    "all": 472,
+    "nonblank": 408
+  },
+  "sarcasm_detection_simplified_lines": {
+    "all": 366,
+    "nonblank": 354
+  }
+}

@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.tmp
+data/*.csv
+custom_dataset/
+annotation_results/merged*.csv
+annotation_results/round2_agreements.csv
+annotation_results/round2_manual_review.csv
+annotation_results/consensus_labels.csv
+annotation_results/final_custom_dataset.csv
+annotation_results/*examples.csv
+annotation_results/external_predictions.csv
+demo/annotation_150_fixed/annotations_*.csv
+demo/annotation_results/consensus_labels.csv
